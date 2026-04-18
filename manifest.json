@@ -1,0 +1,7 @@
+{
+  "display_name": "AI 日程管家",
+  "author": "你的名字",
+  "version": "1.0.0",
+  "js": "index.js",
+  "loading_order": 100
+}
